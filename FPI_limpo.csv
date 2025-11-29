@@ -7,10 +7,10 @@ Engenheiro,Semanalmente,Fotos,"Prazos, Custos, Observações técnicas, Materiai
 Outro,Semanalmente,Fotos,Etapas concluidas,Não,Sim,Histórico de fotos,WhatsApp,Não,Pontualidade e responsabilidade.,Clientes,Fotos
 Engenheiro,Semanalmente,Fotos,"Prazos, Custos, Etapas concluidas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,,Gestão e Afins,Fotos
 Mestre De Obras,Semanalmente,"Fotos e planilha; grupo de whatsapp; após isso, relatório.","Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas, Atrasos; situações adversas.",Sim,Sim,Check liste de tarefa,WhatsApp,Não,"O Whatsapp não é uma boa ferramenta para um log; especialmente porque não é possível compartilhar o histórico. Outras ferramentas similares são caras, e/ou pouco populares.",Operações,Fotos
-Engenheiro,Quinzenal,Fotos,"Prazos, Custos",Sim,Sim,Check liste de tarefa,WhatsApp,Não,,Gestão e Afins,Fotos
-Engenheiro,Quinzenal,Planilhas,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Check liste de tarefa,Drive,Não,Coleta de dados em tempo real,Gestão e Afins,Planilhas
+Engenheiro,Quinzenalmente,Fotos,"Prazos, Custos",Sim,Sim,Check liste de tarefa,WhatsApp,Não,,Gestão e Afins,Fotos
+Engenheiro,Quinzenalmente,Planilhas,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Check liste de tarefa,Drive,Não,Coleta de dados em tempo real,Gestão e Afins,Planilhas
 Engenheiro,Semanalmente,Aplicativo,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Não,Sim,Compartilhamento de relatórios,WhatsApp,Não,,Gestão e Afins,Outros
-Consultor De SGQ,Diariamente,Fotos,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Notificações,WhatsApp,Sim,Sienge e outros ,Gestão e Afins,Fotos
+Consultor De Sgq,Diariamente,Fotos,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Notificações,WhatsApp,Sim,Sienge e outros ,Outros,Fotos
 Cliente,Semanalmente,Fotos e um funcionario fica responsavel pela planilha,"Prazos, Custos, Observações técnicas, Materiais, experiencia da equipe",Não,Não,Compartilhamento de relatórios,WhatsApp,Não,"a maior dificuldade é ""o cara fez e funcionou"" geralmente sempre dps de 2 semanas começa a dar pau em algumas coisas",Clientes,Fotos
 Arquiteto,Semanalmente,"Panilha, relatório, fotos e um site chamado Trello","Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Histórico de fotos,WhatsApp,Sim,Algo mais específico para a área seria interessante,Gestão e Afins,Fotos
 Outro,Diariamente,Relatórios,"Prazos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Check liste de tarefa,WhatsApp,Não,Não ter uma ferramenta em aplicativo simples e eficaz para acompanhar o andamento  e compartilhar. ,Clientes,Relatórios
@@ -23,7 +23,7 @@ Coordenador,Diariamente,Fotos,"Prazos, Custos, Observações técnicas, Etapas c
 Estudante,Semanalmente,Todas as anteriores,"Prazos, Custos, Materiais",Sim,Sim,Check liste de tarefa,WhatsApp,Sim,"Acompanhamento -> Averiguar o andamento dos processos/atividades sendo realizados junto a gerencia dos recursos/materiais. Muitas vezes os materiais atrasam, e transmitem esse problema aos serviços e prazos.",Clientes,Outros
 Outro,Semanalmente,Relatórios,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Check liste de tarefa,WhatsApp,Não,,Clientes,Relatórios
 Engenheiro,Diariamente,Todos acima.,"Prazos, Custos",Não,Sim,Compartilhamento de relatórios,Sistema interno,Sim,Medição de obra ,Gestão e Afins,Outros
-Engenheiro,Quinzenal,Relatórios,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,,Gestão e Afins,Relatórios
+Engenheiro,Quinzenalmente,Relatórios,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,,Gestão e Afins,Relatórios
 Gestor De Obras,Diariamente,Planilhas,"Prazos, Custos, Etapas concluidas",Não,Sim,Check liste de tarefa,Sistema interno,Sim,,Gestão e Afins,Planilhas
 Engenheiro,Semanalmente,Todos a Cima,"Custos, Observações técnicas",Não,Sim,Histórico de fotos,WhatsApp,Sim,,Gestão e Afins,Outros
 Engenheiro,Semanalmente,Fotos,"Prazos, Custos, Etapas concluidas",Sim,Sim,Check liste de tarefa,WhatsApp,Não,A robustez das informações,Gestão e Afins,Fotos
@@ -43,12 +43,12 @@ Engenheiro,Semanalmente,Planilhas,"Prazos, Custos, Materiais, Etapas concluidas"
 Projetista,Diariamente,Planilhas,Prazos,Sim,Sim,Compartilhamento de relatórios,Planilha e relatórios ,Sim,Alimentação do processo e gestão dos dados ,Gestão e Afins,Planilhas
 Desenhista Projetista,Diariamente,Planilhas,"Prazos, Custos, Materiais, Etapas concluidas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Sim,Garantir que o responsável por cada etapa mantenha a planilha de controle atualizada. ,Gestão e Afins,Planilhas
 Projetista Industrial,Semanalmente,Fotos,"Custos, Observações técnicas, Materiais",Sim,Sim,Check liste de tarefa,WhatsApp,Não,Atualização em tempo real e desencontro de informações ,Gestão e Afins,Fotos
-Gestão,Quinzenal,Planilhas,"Prazos, Custos, Etapas concluidas",Sim,Sim,Check liste de tarefa,WhatsApp,Não,,Gestão e Afins,Planilhas
+Gestão,Quinzenalmente,Planilhas,"Prazos, Custos, Etapas concluidas",Sim,Sim,Check liste de tarefa,WhatsApp,Não,,Gestão e Afins,Planilhas
 Engenheiro,Diariamente,Planilhas,Custos,Sim,Sim,Check liste de tarefa,WhatsApp,Não,Falta de profissionalismo ,Gestão e Afins,Planilhas
 Engenheiro,Diariamente,Relatórios,"Prazos, Custos, Observações técnicas, Materiais",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,Montagem do relatório ,Gestão e Afins,Relatórios
 Engenheiro,Diariamente,Por ligações diárias para os mestres de obra e com fotos e vídeos no WatsApp ,"Prazos, Custos, Etapas concluidas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,Os mestres de obras não passarem a informação de andamento da obra diariamente e com falta de clareza ,Gestão e Afins,Fotos
 Arquiteto,Semanalmente,Fotos,"Prazos, Observações técnicas",Sim,Sim,Compartilhamento de relatórios,WhatsApp,Não,"A maior dificuldade é que a gestão acaba ocorrendo pelo whatsapp, e isso faz com que as pessoas não tenham atenção ao andamento das etapas, o as observações, acaba caindo no esquecimento durante a conversa.",Gestão e Afins,Fotos
-Corretor De Imóveis,Quinzenal,Fotos,Etapas concluidas,Sim,Sim,Histórico de fotos,WhatsApp,Não,Situação da execução da obra,Clientes,Fotos
+Corretor De Imóveis,Quinzenalmente,Fotos,Etapas concluidas,Sim,Sim,Histórico de fotos,WhatsApp,Não,Situação da execução da obra,Clientes,Fotos
 Corretor De Imóveis,Semanalmente,Planilhas,Etapas concluidas,Não,Sim,Compartilhamento de relatórios,WhatsApp,Não,Timidez,Clientes,Planilhas
 Engenheiro,Diariamente,Aplicativo,"Prazos, Custos, Observações técnicas, Materiais, Etapas concluidas",Não,Sim,Notificações,WhatsApp,Sim,,Gestão e Afins,Outros
 Arquiteto,Diariamente,Fotos,Observações técnicas,Não,Sim,Check liste de tarefa,WhatsApp,Não,Falta de conhecimento técnico dificulta a comunicação com outras pessoas ,Gestão e Afins,Fotos
